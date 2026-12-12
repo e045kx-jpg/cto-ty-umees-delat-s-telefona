@@ -1,0 +1,33 @@
+{
+  "sessionId": "5c6d4f7a-1fbd-40fc-ba77-fc9b3ed0c06d",
+  "name": "ты",
+  "createdAt": "2026-12-12T05:04:26.590Z",
+  "filename": "5c6d4f7a-1fbd-40fc-ba77-fc9b3ed0c06d.json",
+  "geminiStarted": true,
+  "messages": [
+    {
+      "id": "4fb2ffa1-6b11-4f8a-b5ae-c4fb7dea257f",
+      "role": "user",
+      "content": "ты",
+      "status": "pending",
+      "model": "gemini-3.8-flash-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-12-12T05:04:26.783Z",
+      "sender": "ios",
+      "is_cancelled": false
+    },
+    {
+      "id": "4a7ea9fa-bcc2-4062-8f4d-b66c77e852cc",
+      "role": "agent",
+      "content": "error: Eligibility check failed: Your current account is not eligible for Antigravity, because it is not currently available in your location.\nEligibility check failed: Your current account is not eligible for Antigravity, because it is not currently available in your location.",
+      "status": "error",
+      "model": "gemini-3.8-flash-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": "4fb2ffa1-6b11-4f8a-b5ae-c4fb7dea257f",
+      "created_at": "2026-12-12T05:04:27.789Z",
+      "sender": "macOS",
+      "is_cancelled": false
+    }
+  ]
+}
